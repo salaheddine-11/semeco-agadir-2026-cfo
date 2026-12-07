@@ -1,0 +1,12 @@
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+__pycache__/
+*.pyc
