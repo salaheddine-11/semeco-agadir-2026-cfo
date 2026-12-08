@@ -32,6 +32,7 @@ This private repository is the **single source of truth and backup** for our SEM
 * **[docs/strategy_and_objectives.md](docs/strategy_and_objectives.md)** — 5-year objectives, 4-pillar targets, year-by-year roadmap (FY 11–15), shock-proofing playbook, and our 4-step CFO team meeting workflow.
 * **[docs/wiwag_cfo_mechanics.md](docs/wiwag_cfo_mechanics.md)** — Verified WIWAG accounting formulas and the **6 hidden engine mechanics** uncovered from FY 10 & FY 11 Budget (35.6% "other staff" multiplier, 1.3-year payback on 20k machines, R&D decay below CHF 900k, Eco capex unit savings, tax & cash traps, price-cut break-even math).
 * **[docs/fy11_log.md](docs/fy11_log.md)** — Full FY 11 Scenario, submitted decisions, detailed FY 10 vs. FY 11 Budget breakdown, CFO audit, and FY 12 preparation checklist.
+* **[docs/fy11_pitch.md](docs/fy11_pitch.md)** — Short 30-second spoken pitch for the judge summarizing FY 11 decisions and business reasoning.
 
 ### Source & Official Documents (Root)
 * **[company_1_10.xlsx](company_1_10.xlsx)** — Official FY 10 baseline Excel report for Company 1 (`E1`).
