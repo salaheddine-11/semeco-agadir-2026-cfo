@@ -1,6 +1,6 @@
 # FY 11 Complete Log — Scenario, Decisions, Budget & CFO Audit
 
-> **Status:** Decisions locked Monday 7 Dec 2026. Budget logged below. **Waiting for Actual FY 11 Results (`Résultats ES11`) on Tuesday morning.**
+> **Status:** Complete — FY 11 Decisions, Budget, and Full Actuals across all 4 tabs (`Finances`, `Clients`, `Processus`, `Employés`) logged and verified. *(Optional pending: Sustainability/Management Cockpit scores & Competitor overview.)*
 
 ---
 
@@ -115,9 +115,30 @@
 
 ---
 
-## 5. FY 11 Actual Results (To Be Filled Tuesday Morning)
+## 5. FY 11 Actual Results (Verified — All 4 Tabs Logged)
 
-* **Actual Domestic Demand / Sales (`Volume`) / Market Share:** `TBD`
-* **Actual Net Profit / ROS / Ending Cash / Real LT Interest Rate:** `TBD`
-* **Competitor Moves (Prices, Quality/Eco, Shares):** `TBD`
-* **Key Adjustments Needed for FY 12:** `TBD`
+### Market & Finance (`Finances` & `Clients`)
+* **Actual Domestic Market:** Potential `1,793,751` · Total Market Sales `1,711,900` (`95.4%` saturation)
+* **Actual Domestic Demand / Sales (`Volume`) / Stockout:**
+  * Demand (`Demande`): **`381,812` units** (+24,812 vs. budget)
+  * Sales (`Volume`): **`362,258` units** (`349,000` prod + `13,258` opening stock $\rightarrow$ **0 ending inventory!**)
+  * Unmet Demand (Stockout): **`19,554` units** (~CHF 1.97M lost revenue)
+* **Actual Revenue & Market Share:**
+  * Revenue (`Chiffre d'affaires`): **`CHF 36,588k`** (+CHF 531k vs. budget)
+  * Market Share: **`21.2%` volume** (+1.2pp) · **`20.7%` revenue** (+0.7pp)
+  * Channel Split: Retail `181,405` units (`CHF 1,741k` fee) · Online `180,853` units (`CHF 1,949k` fee) · Transport `CHF 906k`
+  * Indices Confirmed: Quality **`2.7`** · Product Ecology **`4.0`** *(Eco Tax table: `4.2`)*
+* **Implied Competitor Pricing:** Volume share (`21.2%`) > Revenue share (`20.7%`) at CHF 101 implies the other 4 competitors averaged **~CHF 103.50–104.20** (industry avg ~CHF 103.25).
+* **Actual FY 11 Financials (`1'000 CHF`):**
+  * **EBIT:** **`2,409`** (`6.6%` margin; vs. `2,231` budget and `1,742` FY 10)
+  * **Real LT Loan Interest Rate:** **`4.00%`** (`-132k` financial costs; `+5k` deposit interest)
+  * **EBT / Taxes / Net Profit:** **`2,282`** / `-782` / **`1,500`** (**ROS = `4.10%`**, **+57.9% YoY!**)
+  * **Operating Cash Flow / Ending Cash:** **`2,822`** / **`2,080`** (`20` Caisse + `2,060` Banque; **0 overdraft!**)
+  * **Balance Sheet & Ratios:** Total Assets `16,885` · Equity `12,726` (**`75.4%`** Equity Ratio) · Machines NBV `2,023` (`~84.3k/old machine`) · **ROI `15.7%`** · **ROE `13.4%`** · Quick Ratio `668.1%`
+
+### Production & HR Actuals (`Processus` & `Employés`)
+* **Production & Productivity:** Produced `349,000` units (`116.0` workers, actual productivity `3,009`, max worker productivity `3,051`, max labor capacity `353,933`, max machine capacity `360,000` across `24` old machines in `3` halls / `30` slots).
+* **Unit Production Cost (`53.73 CHF/unit`):** Material `24.61` (`8,589k`), Worker labor `24.33` (`8,491k`), Overhead `0.15` (`53k`), Energy `2.55` (`890k`, `10%` green), Recycling `0.47` (`164k`), Prod Dep `1.62` (`564k`). Total Prod COGS on units sold: `10,550k` + Material COGS `8,918k`.
+* **Full Unit Cost (`Prix de revient`) & Profit/Unit:** **`96.87 CHF/unit`** vs. `101.00 CHF` price $\rightarrow$ **`+4.13 CHF/unit`** net profit! Storage cost dropped to `43k` (`38k` var + `5k` fixed; `0` ending stock).
+* **Workforce & Turnover:** Total `178.3` FTE (`116.0` Prod, `6.0` M&S, `9.0` Apprentices `5.3%`, `41.3` Other `35.6%` of prod, `6.0` Direction). Attractiveness **`2.9 / 10`**, Turnover **`15.0%`** (`4.0%` natural + `11.0%` voluntary = `25.9` exits; usable attrition `14.2` FTE), Recruiting cost `229k`, Severance `0k`, Training `218k` (`116k` Prod, `30k` M&S, `72k` Other).
+* **Default FY 12 "Do Nothing" Baseline Warning:** At CHF 101 & 349k units under the FY 12 oil/wage/tax shock, EBIT crashes `2,409 → 877` (`2.5%`) and Net Profit crashes `1,500 → 275` (`0.78%` ROS)! Must raise price, modernize machines, and execute Eco differentiation in FY 12.

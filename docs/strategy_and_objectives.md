@@ -37,15 +37,15 @@ At Friday's Annual General Meeting (AG), Company 1 is judged across **4 intercon
 
 ---
 
-## 3. Multi-Year Roadmap (FY 11 – FY 15)
+## 3. Multi-Year Roadmap & FY 13–15 Comeback Masterplan
 
-| Year | Primary Focus | Key CFO Moves |
+| Year | Primary Focus | Key CFO Moves & Concrete Recommendations |
 | :--- | :--- | :--- |
-| **FY 11** *(Done)* | Clean up inventory & build cash | Stock `13.3k → ~5.3k`, hold CHF 101 margin, build **~CHF 1.5M–1.7M cash** war chest. |
-| **FY 12** *(Tomorrow)* | **Pivot & Build the Engine** | Buy first batch of 20k machines (`E14`), raise R&D (`E12`) & Eco (`E16`), upgrade materials if team aligns on premium, fix wages/training, deploy excess cash smartly (`E34`/`E35`). |
-| **FY 13** | **Scale & Differentiate** | Continue machine replacement, climb Quality/Eco indices to capture premium share, evaluate Foreign Market (`E1`) only if profitable. |
-| **FY 14** | **Compound & Defend** | Push ROS toward **8%+**, strengthen all 3 Sustainability indices (7+/10), pay down expensive debt, stay shock-proof. |
-| **FY 15** | **Peak for Friday AG** | Maximize final-year profit, share price, operating cash flow, and Triple Bottom Line; end with lean stock (~5,000 units) and no unrecovered late capex. |
+| **FY 11** *(Done)* | Clean up inventory & build cash | **Beat!** Stock `13.3k → 0`, Share `21.2%`, Profit `1,500k` (`ROS 4.10%`), Cash **`2,080k`** (`0` overdraft). |
+| **FY 12** *(Locked)* | Pivot product & preserve war chest | **Partial team entry:** Price `112`, `E4 = 1`, R&D `1,300k` (`Quality 2.7 → 3.7`), `E21 = 1` (`Prod Eco 4.0 → 6.0`). Prod & HR missed (`354k` cap, `2.9` Attractiveness), **accidentally avoiding ~CHF 1.0M/yr payroll bloat** and building a **`~2.5M–3.2M` FY 13 cash war chest** (`~1,374k` real budget profit). |
+| **FY 13** *(Comeback Year 1)* | **Deploy the War Chest: Modernize + HR Reset + Eco Sprint** | • **Machines (`E14 = 4–6`, `E15 = 4–6`):** Swap old 15k/5w machines for 20k/4w (or newer gen) inside existing 3 halls (`24/30` slots). At `6/6`, capacity jumps `360k → 390k` and productivity jumps `3,000 → ~3,520+` $\rightarrow$ trim `-4 to -8` workers strictly via attrition (`CHF 0` severance) + `-2` automatic "other staff" (**~CHF 700k–1.0M/yr permanent savings**).<br>• **HR Reset:** Jump `E27` worker wage (`60k → 64k–65k`), `E31` training (`2.5–3.0` kCHF/pers), voluntary benefits (`150k–200k`), `E10` CSR (`150k`) $\rightarrow$ Attractiveness `2.9 → ~4.5–5.0`, cut `267k` recruiting bleed.<br>• **Quality & Eco:** Keep `E12 ≥ 1,400k–1,500k` (`Quality 3.7 → 4.8+`), jump `E16 = 500k–600k` & `E17 = 60%–80%` (`Eco 6.0 → 7.0+`); test `E20 = 1` live in FY 13 budget.<br>• **Debt & Cash:** Fix `B7` to real rate and repay excess LT loan (`E34`) to land ending cash at **CHF 500k–700k**. |
+| **FY 14** *(Comeback Year 2)* | **Scale & Compound Margins** | • **Second Machine Wave (`E14 = 6+`, `E15 = 4–6`):** Cross **`≥ 420,000` capacity** (COO target) while trimming another batch of workers inside attrition.<br>• Push **Quality `≥ 5.5`**, **Eco `≥ 7.0`**, **Attractiveness `≥ 6.0`**, **Turnover `< 9%`**.<br>• Lift premium pricing (`CHF 118–124+` backed by top-tier Quality/Eco) $\rightarrow$ **ROS `6%–8%`**. Only enter Foreign Market (`E1 = 1`) if FX + EUR margin clears full costs cleanly. |
+| **FY 15** *(Peak Year)* | **Harvest & Win Friday AG** | • Zero late unrecovered capex; run the modernized `420k+` factory at high utilization (`25%+` share, `Quality ≥ 6.0`, `Eco ≥ 7.0`, `Attractiveness ≥ 6.5`, `Turnover < 8%`).<br>• Peak **ROS `≥ 8.0%+`**, Share Price, Operating Cash Flow, Triple Bottom Line, lean `~5,000` stock, and **`CHF 0` overdraft**. |
 
 ---
 
@@ -75,5 +75,11 @@ Confirm our exact positioning for the year so Price, Quality, Ecology, Ads, and 
    * Run Cash Bridge & adjust **Long-Term Loan (`E34`)** and **Dividends (`E35`)** to land ending cash in **CHF 350k–550k**.
    * **Stress-Test Downside:** Check whether a **-10% sales miss** keeps cash safely above CHF 20k (zero 8% bridging loan!).
 
-### Step 4 — Freeze & Lock
-One person enters final agreed numbers on the web platform; CFO verifies `B1`, `E13`, `E23`, `B7`, and `Trésorerie finale` before submission.
+### Step 4 — Zero-Mistake CFO Lock Gate (Mandatory Starting FY 13)
+After FY 12's partial-entry miss (Production & HR tabs left at FY 11 defaults), **nobody submits decisions until all 3 gates clear**:
+1. **Single Copy-Paste Entry Sheet:** Write every agreed decision with its exact WIWAG code (`E1–E36`, `B1–B7`) and exact platform unit (e.g., `E31` in `kCHF/person`, `E26` in new hires/yr, `E34` as loan *change* not balance—see [wiwag_cfo_mechanics.md](wiwag_cfo_mechanics.md)).
+2. **4-Tab Pre-Submit Budget Dump:** Export/copy all 4 `Budget détaillé` tabs (`Finances`, `Clients`, `Processus`, `Employés`) *before* final submission.
+3. **60-Second CFO Audit Checklist:** Verify every high-risk line changed as intended:
+   * `Processus`: `Achat/Vente machines` (`E14`/`E15`), `Quantité produite` (`E13` NOT auto-capped by labor!), `Part énergie durable` (`E17`), `Installations éco` (`E16`).
+   * `Employés`: `Ouvriers` (`E23`), `Salaire ouvriers` (`E27`), `Formation ouvriers` (`E31` total = `headcount × input`), `Avantages sociaux`, `Apprentis` (`E26`).
+   * `Finances`: `Taux d'intérêt LT` (`B7` = real rate!), `Variation crédit LT` (`E34`), `Dividendes` (`E35`), and `Trésorerie finale` (`CHF 350k–700k` sweet spot, `Découvert = 0`).

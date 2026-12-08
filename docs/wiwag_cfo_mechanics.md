@@ -16,9 +16,10 @@ All formulas below were mathematically verified against **FY 10 Actuals** (`comp
   * Automatic other-staff reduction: `0.356 × 108k = CHF 38.4k/yr`
   * **Total Savings = ~CHF 112.6k / worker / year!**
 * **New 20,000-Unit Machine ROI (`E14`):**
-  * Old machine: 15,000 capacity, 5 workers (`3,000 units/worker`).
-  * New FY 11 machine: **250k capex**, **20,000 capacity**, still **5 workers** (`4,000 units/worker`, **+33.3% productivity!**).
-  * Buying **3 new machines (CHF 750k)** to replace **4 old machines** keeps identical 60,000 capacity while saving **5 production workers + ~1.8 other staff = ~CHF 563k/year** $\rightarrow$ **~1.33-year payback** (even faster after old-machine sale proceeds!).
+  * Old machine: `15,000` capacity, `5` workers (`3,000 units/worker`).
+  * FY 12 machine generation: **`350k` capex, `20,000` capacity, ONLY `4` workers (`5,000 units/worker` = `+66.7%` productivity!)**, `1.4` base energy/unit.
+  * **Swap Math (FY 13 Comeback Engine):** Swapping **`6` new machines (`2,100k`)** for **`6` old machines** keeps `24/30` hall slots (6 free!), raises capacity `360k → 390k`, and lifts fleet base productivity `3,000 → 3,421` (`~3,520+` actual with training). That lets **`110` workers** produce `~390k` units (trimming `-6` prod + `-2.1` other staff via zero-severance attrition = **~CHF 700k–950k/yr permanent savings** while *growing* capacity +30k!).
+  * **Never Hire Into Old Machines:** Adding `+8` workers (`116 → 124`) to run 1 extra machine triggers `+2.85` "other staff" (`35.6%` rule) = **~CHF 1.0M/yr extra fixed payroll**. Modernize machines instead!
   * **Hall Space:** 3 existing halls fit **30 machines** (currently 24 used = **6 free slots** before needing a CHF 4.2M new hall).
   * **Zero-Severance Rule:** Usable natural/voluntary attrition is **~13.5–14.2 staff/year** (55% of total turnover). Stay within this cap when trimming staff to pay **CHF 0** in CHF 60k/person severance!
 
@@ -34,8 +35,8 @@ All formulas below were mathematically verified against **FY 10 Actuals** (`comp
   * Total unit drop ≈ **-CHF 0.31–0.34/unit** (~**CHF 110k–119k/yr** permanent savings across 350k units $\rightarrow$ ~2-year payback + green-tax shield!).
 
 ### 4. Exact Tax Formula & The Double Cash Trap
-$$\text{Total Taxes} = 20\% \times \text{EBT} \;+\; 3\% \times \text{Opening Equity (after prior dividend)}$$
-*(Verified FY 10: `20% × 1,580 + 3% × 10,476 = 316 + 314.3 = 630.3` vs. actual `630`!)*
+$$\text{Total Taxes} = \text{Profit Tax Rate} \times \text{EBT} \;+\; 3\% \times (\text{Capital Social} + \text{Prior Year Réserves})$$
+*(Verified to the franc across all 3 years: FY 10 `20% × 1,580 + 3% × 10,476 = 630.3 ≈ 630`; FY 11 Actual `20% × 2,282 + 3% × 10,876 = 782.7 ≈ 782`; FY 12 Budget `22% × 2,227 + 3% × 11,226 = 826.7 ≈ 827`!)*
 * **Too Little Cash (< CHF 20k `Caisse`):** Triggers automatic **Bridging Loan (`Découvert`) at 8.0%** in FY 11 (painful!).
 * **Too Much Idle Cash:** Bank deposits pay only **0.50%**, while long-term debt costs **4%+** and equity pays **3% capital tax**. Idle cash destroys value!
 * **CFO Target Cash Balance:** **CHF 350k–550k** at year-end.
@@ -67,3 +68,20 @@ $$\text{Storage Cost} = \frac{\text{Opening Stock} + \text{Ending Stock}}{2} \ti
 | **Price Cut Break-Even Math** | Cutting CHF 1 on 357k units costs **-CHF 326k EBIT** (**-CHF 261k Net Profit**) $\rightarrow$ requires **+5,856 extra units sold** just to break even! |
 | **Downside Stress Rule (approx.)** | Every **-10,000 units** below forecast cuts Net Profit by **~-CHF 450k** and Ending Cash by **~-CHF 630k** (when units were already produced). |
 | **Foreign Market Margin Check (FY 11)** | At EUR 75 & FX **0.96 CHF/EUR**: Revenue = **CHF 72.00** minus EUR 5 transp (**4.80**) minus 11.5% retail (**8.28**) = **CHF 58.92** vs. **CHF 53.73** prod cost alone $\rightarrow$ **Unprofitable at mid-quality!** |
+
+---
+
+## 3. Critical WIWAG Input Units & Entry Traps (Pre-Submit Cheat Sheet)
+
+Never enter totals where WIWAG expects per-person or delta values:
+
+| Code | Field | Exact WIWAG Input Unit | Common Mistake to Avoid |
+| :---: | :--- | :--- | :--- |
+| **`E31`** | Worker training | **`1'000 CHF / person`** | Typing `250` instead of `2.0` budgets `~30M CHF`! |
+| **`E32`** | M&S training | **`1'000 CHF / person`** | Typing `60` instead of `8.5` budgets `420k CHF`! |
+| **`E23`** | Production staff | **Target headcount or net change** *(WIWAG auto-replaces turnover!)* | Do NOT add turnover replacements (`+25`) on top of net growth (`+8`). Also verify `E13` isn't auto-capped by `E23 × max productivity`. |
+| **`E26`** | Apprentices | **New hires this year** | `3` keeps total at `9` (3-year track). Typing `9` jumps total to `15`! |
+| **`E34`** | Long-term bank loan | **Change (`+` borrow / `-` repay)** in `1'000 CHF` | `0` keeps `3,300k`. Typing `3300` doubles debt to `6,600k`! |
+| **`B7`** | LT loan interest rate | **Actual % rate** (e.g. `4.0`) | Leaving `3.0` default understates interest by `33k` on `3,300k` loan! |
+| **`E4`/`E20`/`E21`** | Retail / Mat Quality / Mat Eco | **`1 = High`, `2 = Medium`** | Smaller number = higher tier! |
+| **`E11`/`E22`/`E33`/`E36`** | Additional income/expenditure | **`+` income / `-` expenditure** (`1'000 CHF`) | Always include the minus sign `-` for manual expenditures! |
