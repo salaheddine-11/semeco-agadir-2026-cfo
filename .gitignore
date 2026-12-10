@@ -10,3 +10,14 @@ desktop.ini
 *.bak
 __pycache__/
 *.pyc
+
+# Local photos, images & media assets (do not push to GitHub)
+photo/
+assets/
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[mM][pP]4
+*.[mM][oO][vV]

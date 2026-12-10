@@ -35,7 +35,8 @@ This private repository is the **single source of truth and backup** for our SEM
 * **[docs/wiwag_cfo_mechanics.md](docs/wiwag_cfo_mechanics.md)** — Verified WIWAG accounting formulas and the **6 hidden engine mechanics** uncovered from FY 10 & FY 11 Budget (35.6% "other staff" multiplier, 1.3-year payback on 20k machines, R&D decay below CHF 900k, Eco capex unit savings, tax & cash traps, price-cut break-even math).
 * **[docs/fy11_log.md](docs/fy11_log.md)** — Full FY 11 Scenario, submitted decisions, detailed FY 10 vs. FY 11 Budget breakdown, CFO audit, and verified FY 11 Actual Results across all 4 tabs.
 * **[docs/fy12_log.md](docs/fy12_log.md)** — FY 12 Scenario, locked decisions vs. team proposal audit, FY 12 Detailed Budget, and the FY 13–15 Comeback Masterplan.
-* **[docs/marketing_strategy_zeno.md](docs/marketing_strategy_zeno.md)** / **[docs/marketing_strategy_zeno_fr.md](docs/marketing_strategy_zeno_fr.md)** — CFO-verified **ZÉNO** FY 12 Marketing Strategy & Concept (4P, QQOQCCP, AIDA funnel & Phase 2 FY 13–15 roadmap) in English and French.
+* **[docs/marketing_strategy_zeno.md](docs/marketing_strategy_zeno.md)** / **[docs/marketing_strategy_zeno_fr.md](docs/marketing_strategy_zeno_fr.md)** — CFO-verified **ZÉNO SOLO** FY 12 Marketing Strategy & Concept (women-only single-product focus, 4P, QQOQCCP, AIDA funnel & Phase 2 FY 13–15 roadmap) in English and French.
+* **[docs/promo_film_blueprint_zeno_solo.md](docs/promo_film_blueprint_zeno_solo.md)** — 55-second, 16-shot Cinematic Promotional Film Director's Blueprint for **ZÉNO SOLO** (visual/audio contrast, exact camera/lens specs, actor body language, and creative options).
 * **[docs/fy11_pitch.md](docs/fy11_pitch.md)** — Short 30-second spoken pitch for the judge summarizing FY 11 decisions and business reasoning.
 
 ### Source & Official Documents (Root)
